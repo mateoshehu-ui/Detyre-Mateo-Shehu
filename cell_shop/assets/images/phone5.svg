@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+  <rect x="16" y="8" rx="18" width="168" height="284" fill="#eef6ff" />
+  <rect x="30" y="42" rx="10" width="140" height="190" fill="#fff" />
+  <rect x="78" y="16" rx="4" width="44" height="6" fill="#222" />
+  <circle cx="100" cy="255" r="7" fill="#222" />
+  <text x="100" y="160" font-size="20" text-anchor="middle" fill="#075985" font-family="Arial">Phone 5</text>
+</svg>
